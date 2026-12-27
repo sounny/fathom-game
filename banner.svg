@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4db3f0"/>
+      <stop offset="1" stop-color="#c8eeff"/>
+    </linearGradient>
+    <linearGradient id="seaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#19b6d6"/>
+      <stop offset="0.32" stop-color="#0b5582"/>
+      <stop offset="0.72" stop-color="#062240"/>
+      <stop offset="1" stop-color="#020b18"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="145" fill="url(#skyGrad)"/>
+  <rect y="145" width="1200" height="335" fill="url(#seaGrad)"/>
+  <!-- Sun & Clouds -->
+  <circle cx="1030" cy="64" r="34" fill="#ffe066"/>
+  <g fill="#ffffff" opacity="0.92">
+    <ellipse cx="320" cy="68" rx="56" ry="18"/>
+    <ellipse cx="358" cy="58" rx="34" ry="14"/>
+    <ellipse cx="780" cy="56" rx="64" ry="20"/>
+    <ellipse cx="826" cy="48" rx="36" ry="14"/>
+  </g>
+  <!-- Island & Lighthouse -->
+  <path d="M40 150 Q140 94 240 150 Z" fill="#3ca86a"/>
+  <ellipse cx="140" cy="150" rx="108" ry="12" fill="#f0cb86"/>
+  <polygon points="106,142 112,60 132,60 138,142" fill="#ffffff"/>
+  <rect x="108" y="108" width="28" height="14" fill="#e85334"/>
+  <rect x="110" y="76" width="24" height="14" fill="#e85334"/>
+  <rect x="114" y="48" width="16" height="12" fill="#fef08a"/>
+  <polygon points="110,48 122,34 134,48" fill="#e85334"/>
+  <!-- Surface Waves -->
+  <path d="M0 145 Q150 132 300 145 T600 145 T900 145 T1200 145 L1200 166 L0 166 Z" fill="#2ad1e8"/>
+  <!-- Sun Caustics -->
+  <g fill="#baf6ff" opacity="0.11">
+    <polygon points="220,160 280,160 400,480 290,480"/>
+    <polygon points="560,160 630,160 760,480 650,480"/>
+    <polygon points="880,160 940,160 1050,480 950,480"/>
+  </g>
+  <!-- Jellyfish -->
+  <g transform="translate(1010 265)" opacity="0.72">
+    <path d="M-24 0 A24 22 0 0 1 24 0 Z" fill="#bae6fd"/>
+    <path d="M-14 0 Q-18 22 -10 38 M0 0 Q6 24 -2 44 M14 0 Q18 20 12 36" stroke="#7dd3fc" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- Anglerfish silhouette -->
+  <g transform="translate(970 398)" opacity="0.88">
+    <ellipse cx="0" cy="0" rx="28" ry="20" fill="#23192d"/>
+    <polygon points="22,0 44,-14 44,14" fill="#23192d"/>
+    <path d="M-10,-16 Q-26,-38 -40,-20" stroke="#cbd5e1" stroke-width="2.5" fill="none"/>
+    <circle cx="-40" cy="-18" r="14" fill="#7ef6ff" opacity="0.25"/>
+    <circle cx="-40" cy="-18" r="5" fill="#7ef6ff"/>
+  </g>
+  <!-- Headlight Beam & Hero Submersible -->
+  <polygon points="738,295 1040,210 1040,395 738,318" fill="#fef08a" opacity="0.2"/>
+  <g transform="translate(690 295) rotate(14)">
+    <rect x="-56" y="-12" width="10" height="24" rx="4" fill="#eab308"/>
+    <rect x="-48" y="-5" width="14" height="10" fill="#94a3b8"/>
+    <path d="M-32 -16 L-50 -28 L-44 -8 Z" fill="#d94626"/>
+    <rect x="-18" y="-38" width="32" height="18" rx="6" fill="#e85334"/>
+    <rect x="-11" y="-31" width="18" height="4.5" rx="2" fill="#f6c445"/>
+    <rect x="-42" y="-24" width="90" height="48" rx="24" fill="#ff6b4a"/>
+    <rect x="-32" y="5" width="70" height="7" fill="#f6c445"/>
+    <circle cx="22" cy="-2" r="14" fill="#0ea5e9" stroke="#fde047" stroke-width="3.5"/>
+    <circle cx="26" cy="-6" r="5" fill="#bae6fd"/>
+  </g>
+  <!-- Rising Bubbles -->
+  <g fill="#bae6fd" fill-opacity="0.35" stroke="#e0f2fe" stroke-width="2">
+    <circle cx="628" cy="240" r="8"/>
+    <circle cx="606" cy="212" r="6"/>
+    <circle cx="634" cy="190" r="4"/>
+    <circle cx="590" cy="182" r="5"/>
+  </g>
+  <!-- Depth Ruler Ticks -->
+  <g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="bold" fill="#b5cde2" text-anchor="end">
+    <line x1="1178" y1="158" x2="1178" y2="452" stroke="#7dd3fc" stroke-opacity="0.45" stroke-width="3"/>
+    <text x="1164" y="166">0m</text>
+    <text x="1164" y="256">1km</text>
+    <text x="1164" y="348">4km</text>
+    <text x="1164" y="446">7km</text>
+  </g>
+  <!-- Typography -->
+  <text x="68" y="294" font-family="'Arial Rounded MT Bold','Helvetica Rounded',system-ui,sans-serif" font-size="96" font-weight="900" fill="#04223a" letter-spacing="4">FATHOM</text>
+  <text x="64" y="288" font-family="'Arial Rounded MT Bold','Helvetica Rounded',system-ui,sans-serif" font-size="96" font-weight="900" fill="#ffffff" letter-spacing="4">FATHOM</text>
+  <text x="68" y="338" font-family="'Arial Rounded MT Bold','Helvetica Rounded',system-ui,sans-serif" font-size="28" font-weight="800" fill="#fcd34d" letter-spacing="5">THE RAREST-ANSWER DIVE</text>
+  <text x="68" y="392" font-family="system-ui,Arial,sans-serif" font-size="19" font-weight="600" fill="#bae6fd">62 curated prompts · 23,000+ answers · 6 rarity tiers</text>
+  <text x="68" y="432" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" font-weight="700" fill="#7dd3fc">OpenArcade · Zero ads · Zero trackers · Works offline</text>
+</svg>

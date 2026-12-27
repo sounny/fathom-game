@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1cb5d6"/>
+      <stop offset="0.55" stop-color="#0b4e7a"/>
+      <stop offset="1" stop-color="#04192e"/>
+    </linearGradient>
+    <clipPath id="roundBox">
+      <rect width="128" height="128" rx="24"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#roundBox)">
+    <rect width="128" height="128" fill="url(#water)"/>
+    <rect width="128" height="36" fill="#5cc2f7"/>
+    <circle cx="102" cy="18" r="10" fill="#ffe066"/>
+    <path d="M0 36 Q32 28 64 36 T128 36 L128 48 L0 48 Z" fill="#2bd2e8"/>
+    <polygon points="88,78 128,54 128,104" fill="#fef08a" opacity="0.28"/>
+    <g transform="translate(58 76) rotate(12)">
+      <rect x="-34" y="-5" width="10" height="10" rx="2" fill="#eab308"/>
+      <rect x="-26" y="-22" width="18" height="11" rx="4" fill="#e85334"/>
+      <rect x="-22" y="-18" width="10" height="3" rx="1" fill="#f6c445"/>
+      <path d="M-20 -10 L-32 -18 L-28 -4 Z" fill="#d94626"/>
+      <rect x="-24" y="-14" width="54" height="28" rx="14" fill="#ff6b4a"/>
+      <rect x="-18" y="3" width="42" height="4.5" fill="#f6c445"/>
+      <circle cx="16" cy="-1" r="8.5" fill="#0ea5e9" stroke="#fde047" stroke-width="2.6"/>
+      <circle cx="18.5" cy="-3.5" r="3" fill="#bae6fd"/>
+    </g>
+    <g fill="#bae6fd" opacity="0.8">
+      <circle cx="24" cy="60" r="4.5"/>
+      <circle cx="18" cy="49" r="3"/>
+      <circle cx="32" cy="45" r="2.2"/>
+    </g>
+    <g fill="#7ef6ff" opacity="0.65">
+      <circle cx="26" cy="106" r="2"/>
+      <circle cx="96" cy="112" r="2.4"/>
+      <circle cx="72" cy="118" r="1.6"/>
+    </g>
+  </g>
+</svg>

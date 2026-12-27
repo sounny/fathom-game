@@ -1,42 +1,42 @@
-# Build Brief — Fathom: The Rarest-Answer Dive
+# Build Brief - Fathom: The Rarest-Answer Dive
 
 A self-contained, 100% offline rarest-answer trivia dive game built for **OpenArcade**, inspired by Krillion Unlimited.
 
 ## The Game
 
-Clean flat rounded Canvas 2D ocean world in the OpenArcade style — sunlit sky, striped lighthouse, bobbing dive boat, hero mini-submersible (**Nautie**), layered ocean zones, depth-reactive headlight beam, ambient sea creatures, and bathymetric milestones — paired with crisp accessible HTML overlays and an embedded 62-prompt knowledge bank (23,000+ unique canonical answers and 3,200+ aliases).
+Clean flat rounded Canvas 2D ocean world in the OpenArcade style: sunlit sky, striped lighthouse, bobbing dive boat, hero mini-submersible (**Nautie**), layered ocean zones, depth-reactive headlight beam, ambient sea creatures, and bathymetric milestones, paired with crisp accessible HTML overlays and an embedded 62-prompt knowledge bank (23,000+ unique canonical answers and 3,200+ aliases).
 
 ### Core Loop
 
 1. Pick **Classic** (7 prompts, ramping difficulty), **Today's Dive** (deterministic daily seed generated locally from the calendar date), or **Endless** (unlimited prompts with **3 O₂ tanks**).
 2. Read the open category prompt. You have **25 seconds** to type one real answer that fits and press **Dive** (or Enter).
-3. Unrecognized answers are refused with no turn or tank penalty — only clock time passes. Try again until accepted or the clock hits zero (any text still in the box auto-submits on timeout).
-4. Your first accepted answer locks in and plunges Nautie deeper — **10 metres per point**:
-   - **Surface** — 10 pts (+100 m)
-   - **Shallow** — 15 pts (+150 m)
-   - **Pelagic** — 30 pts (+300 m)
-   - **Twilight** — 60 pts (+600 m)
-   - **Deep Cut** — 85 pts (+850 m)
-   - **Abyssal Gem** — 100 pts (+1,000 m, restores +1 O₂ tank in Endless)
+3. Unrecognized answers are refused with no turn or tank penalty - only clock time passes. Try again until accepted or the clock hits zero (any text still in the box auto-submits on timeout).
+4. Your first accepted answer locks in and plunges Nautie deeper: **10 metres per point**:
+   - **Surface** - 10 pts (+100 m)
+   - **Shallow** - 15 pts (+150 m)
+   - **Pelagic** - 30 pts (+300 m)
+   - **Twilight** - 60 pts (+600 m)
+   - **Deep Cut** - 85 pts (+850 m)
+   - **Abyssal Gem** - 100 pts (+1,000 m, restores +1 O₂ tank in Endless)
 5. Classic and Today's Dive top out at 700 pts (7,000 m). Endless continues indefinitely past the Challenger Deep (10,994 m) into Earth's crust and upper mantle.
 6. End-of-dive results include total depth, ocean zone badge, estimated percentile distribution curve (for 7-prompt dives), clipboard emoji summary export, and expandable native `<details>` breakdowns showing sample answers across all 6 tiers.
 
 ## Oceanographic Depth Landmarks
 
-- **40 m** — Recreational scuba limit
-- **200 m** — Twilight Zone begins
-- **332 m** — Deepest scuba dive ever
-- **500 m** — Emperor penguin dive
-- **1,000 m** — Midnight Zone (zero sunlight)
-- **1,800 m** — Grand Canyon depth
-- **2,700 m** — Giant squid territory
-- **3,800 m** — Wreck of the Titanic
-- **4,000 m** — Abyssal Plain (2 °C)
-- **6,000 m** — Hadal Trench begins
-- **7,000 m** — Classic Dive floor
-- **8,849 m** — Mount Everest inverted
-- **10,994 m** — Challenger Deep, Mariana Trench
-- **15 km / 35 km / 100 km** — Oceanic crust, upper mantle, deep lithosphere
+- **40 m** - Recreational scuba limit
+- **200 m** - Twilight Zone begins
+- **332 m** - Deepest scuba dive ever
+- **500 m** - Emperor penguin dive
+- **1,000 m** - Midnight Zone (zero sunlight)
+- **1,800 m** - Grand Canyon depth
+- **2,700 m** - Giant squid territory
+- **3,800 m** - Wreck of the Titanic
+- **4,000 m** - Abyssal Plain (2 °C)
+- **6,000 m** - Hadal Trench begins
+- **7,000 m** - Classic Dive floor
+- **8,849 m** - Mount Everest inverted
+- **10,994 m** - Challenger Deep, Mariana Trench
+- **15 km / 35 km / 100 km** - Oceanic crust, upper mantle, deep lithosphere
 
 ## OpenArcade Guidelines (Hard Rules)
 

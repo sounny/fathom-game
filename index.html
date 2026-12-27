@@ -1365,7 +1365,7 @@
       <div class="brand-eyebrow">OpenArcade · Offline Trivia Dive</div>
       <h1 id="gameTitle">FATHOM</h1>
       <p class="title-sub">The Rarest-Answer Dive</p>
-      <p class="title-desc">Skip the obvious first guess. Every accepted answer plunges Nautie deeper — 10 metres per point, up to 7,000 m in Classic.</p>
+      <p class="title-desc">Skip the obvious first guess. Every accepted answer plunges Nautie deeper: 10 metres per point, up to 7,000 m in Classic.</p>
 
       <fieldset class="mode-fieldset">
         <legend>Choose dive mode</legend>
@@ -1520,7 +1520,7 @@
     <ol class="rules-list">
       <li>Pick <strong>Classic</strong> (7 prompts), <strong>Today's Dive</strong> (same 7 prompts all day offline), or <strong>Endless</strong> (keep diving until your 3 O₂ tanks run out).</li>
       <li>You get <strong>25 seconds</strong> per prompt. Type one real answer that fits and press <strong>Dive</strong> (or Enter).</li>
-      <li>An unrecognized guess costs <strong>no turn and no air tank</strong> — only clock time. Keep trying!</li>
+      <li>An unrecognized guess costs <strong>no turn and no air tank</strong>: only clock time. Keep trying!</li>
       <li>Your <strong>first accepted answer</strong> ends the prompt. Every point sinks Nautie <strong>10 metres</strong>. If text is still in the box at 0 seconds, it auto-submits.</li>
       <li>In Endless, passing or timing out drains <strong>1 O₂ tank</strong>. Landing an <strong>Abyssal Gem (100 pts)</strong> restores <strong>+1 O₂ tank</strong> (up to 3).</li>
     </ol>
@@ -1538,13 +1538,13 @@
         <tr><td style="color: var(--sky); font-weight: 800;">● Surface</td><td>10</td><td>+100 m</td><td>First word on everyone's lips</td></tr>
         <tr><td style="color: var(--teal); font-weight: 800;">●● Shallow</td><td>15</td><td>+150 m</td><td>Common currents, gentle drift</td></tr>
         <tr><td style="color: var(--mint); font-weight: 800;">●●● Pelagic</td><td>30</td><td>+300 m</td><td>Known, past the obvious</td></tr>
-        <tr><td style="color: var(--gold); font-weight: 800;">●●●● Twilight</td><td>60</td><td>+600 m</td><td>Sharp recall — few swim here</td></tr>
+        <tr><td style="color: var(--gold); font-weight: 800;">●●●● Twilight</td><td>60</td><td>+600 m</td><td>Sharp recall - few swim here</td></tr>
         <tr><td style="color: var(--rose); font-weight: 800;">●●●●● Deep Cut</td><td>85</td><td>+850 m</td><td>True obscurity, crushing depth</td></tr>
         <tr><td style="color: var(--violet); font-weight: 800;">●●●●●● Abyssal Gem</td><td>100</td><td>+1,000 m</td><td>Trench mastery (+1 O₂ in Endless)</td></tr>
       </tbody>
     </table>
     <p style="font-size: 0.85rem; color: var(--ink-muted); margin: 0;">
-      <strong>Controls:</strong> Type &amp; press Enter to dive · <strong>Esc</strong> pauses/closes dialogs · <strong>P</strong> pauses &amp; <strong>M</strong> mutes when not typing in the answer box.
+      <strong>Controls:</strong> Type &amp; press Enter to dive · <strong>Esc</strong> closes dialogs, exits the cabinet when embedded, or pauses standalone · <strong>P</strong> pauses &amp; <strong>M</strong> mutes when not typing in the answer box.
     </p>
     <form method="dialog" class="dialog-actions">
       <button type="submit" class="btn btn-primary">Got It</button>
@@ -1616,7 +1616,7 @@
           depth: 600,
           color: "#fcd34d",
           emoji: "🪼",
-          flavor: "Sharp recall — few swim here.",
+          flavor: "Sharp recall - few swim here.",
           svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5.5 11.5a6.5 6.5 0 0 1 13 0c0 1.4-.9 2-2 2h-9c-1.1 0-2-.6-2-2z"/><path d="M8 14c-.6 2 .5 3.6 0 6M12 14c.4 2.4-.5 4.2 0 6.5M16 14c-.5 2.1.6 3.5.1 6"/></svg>'
         },
         {
@@ -2388,7 +2388,7 @@
         const match = matchAnswer(state.currentPrompt, raw);
         if (!match) {
           sound.refuse();
-          showRefusal(`"${raw}" wasn't recognized — try another!`);
+          showRefusal(`"${raw}" wasn't recognized - try another!`);
           if (!prefersReducedMotion.matches) {
             el.answerInput.classList.remove("shake");
             void el.answerInput.offsetWidth;
@@ -2725,7 +2725,7 @@
         let ok = false;
         try { ok = document.execCommand("copy"); } catch (_) {}
         document.body.removeChild(ta);
-        showToast(ok ? "Result copied to clipboard!" : "Copy unavailable here — screenshot your dive!");
+        showToast(ok ? "Result copied to clipboard!" : "Copy unavailable here - screenshot your dive!");
       }
 
       function openPause() {
@@ -3545,12 +3545,21 @@
         const typingInInput = document.activeElement === el.answerInput;
 
         if (e.key === "Escape") {
-          if (state.screen === "playing" && !el.pauseDialog.open) {
-            e.preventDefault();
-            openPause();
-          } else if (el.pauseDialog.open) {
+          if (e.repeat) return;
+          if (el.pauseDialog.open) {
             e.preventDefault();
             closePause();
+            return;
+          }
+          if (window.parent && window.parent !== window) {
+            try {
+              window.parent.postMessage({ type: "openarcade:escape" }, location.origin);
+            } catch (_) {}
+            return;
+          }
+          if (state.screen === "playing") {
+            e.preventDefault();
+            openPause();
           }
           return;
         }

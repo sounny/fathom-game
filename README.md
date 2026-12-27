@@ -25,7 +25,7 @@ A rarest-answer trivia dive game built for **OpenArcade**. Every prompt accepts 
 | Deep Cut | 85 | +850 m |
 | Abyssal Gem | 100 | +1,000 m |
 
-Typo-tolerant fuzzy matching (Damerau-Levenshtein), diacritic stripping, alias expansion, plural/singular normalization, and wordplay prefix/suffix stripping all run 100% locally in the browser across **62 curated prompts** and **23,000+ canonical answers**.
+Typo-tolerant fuzzy matching (Damerau-Levenshtein), diacritic stripping, alias expansion, plural/singular normalization, and wordplay prefix/suffix stripping all run 100% locally with **lazy on-demand indexing** across **989 prompts** (252 standalone curated prompts + 737 compact semantic/spelling facets), **42,700+ canonical answers**, and **9,100+ aliases**.
 
 ## Controls
 
@@ -50,7 +50,7 @@ Typo-tolerant fuzzy matching (Damerau-Levenshtein), diacritic stripping, alias e
 
 ## Repository Layout
 
-- `index.html` - the entire game (HTML, CSS, Canvas 2D ocean engine, WebAudio SFX, fuzzy matcher, and embedded 62-prompt bank)
+- `index.html` - the entire game (HTML, CSS, Canvas 2D ocean engine, WebAudio SFX, lazy indexer, fuzzy matcher, and embedded 989-prompt bank)
 - `BRIEF.md` - build brief, depth milestones, and OpenArcade rules
 - `icon.svg`, `banner.svg` - OpenArcade flat vector artwork
 - `.github/workflows/pages.yml` - GitHub Pages static deployment workflow

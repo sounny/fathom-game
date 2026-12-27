@@ -4,7 +4,7 @@ A self-contained, 100% offline rarest-answer trivia dive game built for **OpenAr
 
 ## The Game
 
-Clean flat rounded Canvas 2D ocean world in the OpenArcade style: sunlit sky, striped lighthouse, bobbing dive boat, hero mini-submersible (**Nautie**), layered ocean zones, depth-reactive headlight beam, ambient sea creatures, and bathymetric milestones, paired with crisp accessible HTML overlays and an embedded 62-prompt knowledge bank (23,000+ unique canonical answers and 3,200+ aliases).
+Clean flat rounded Canvas 2D ocean world in the OpenArcade style: sunlit sky, striped lighthouse, bobbing dive boat, hero mini-submersible (**Nautie**), layered ocean zones, depth-reactive headlight beam, ambient sea creatures, and bathymetric milestones, paired with crisp accessible HTML overlays, lazy on-demand indexing, and an embedded 989-prompt knowledge bank (252 standalone curated prompts + 737 compact semantic/spelling facets, 42,700+ unique canonical answers, and 9,100+ aliases).
 
 ### Core Loop
 
